@@ -5,7 +5,7 @@ res = input('Что вы ищите: ')
 while True:
     try:
         num = int(input('Сколько вы хотите видеть результатов: '))
-        if num > 0:
+        if num < 0:
             break
         print('Введите число больше 0')
     except ValueError:
